@@ -1,0 +1,14 @@
+{
+  "name": "GYMOPS — Cimnastik Operasyon",
+  "short_name": "GYMOPS",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4F6FA",
+  "theme_color": "#0E2A5C",
+  "lang": "tr",
+  "icons": [
+    { "src": "logo/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "logo/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
